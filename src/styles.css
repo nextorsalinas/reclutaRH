@@ -368,3 +368,80 @@ button.link {
 @media (max-width: 520px) {
   .brief, .ledger { grid-template-columns: 1fr; }
 }
+
+/* Internal development: learning recommendations, match badges, and mobility actions */
+.ledger li.gap-item {
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.gap-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+.learning-tip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--lila);
+}
+.plan-btn {
+  flex: none;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--rosa);
+  background: transparent;
+  color: var(--rosa);
+  font: 700 0.72rem var(--mono);
+  cursor: pointer;
+}
+.plan-btn.is-planned {
+  border-color: var(--cempasuchil);
+  background: rgb(255 179 26 / 0.16);
+  color: var(--cempasuchil);
+}
+.brick-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--papel);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.brick-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.brick.is-selected {
+  outline: 1px solid var(--cempasuchil);
+}
+.match-badge {
+  flex: none;
+  font: 500 0.75rem var(--mono);
+  color: var(--cempasuchil);
+}
+.apply-btn {
+  margin-top: 0.45rem;
+  padding: 0.45rem 0.75rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cempasuchil);
+  color: var(--obsidiana);
+  font: 700 0.82rem var(--body);
+  cursor: pointer;
+}
+.apply-btn.is-applied {
+  background: rgb(255 179 26 / 0.22);
+  color: var(--cempasuchil);
+  cursor: default;
+}
